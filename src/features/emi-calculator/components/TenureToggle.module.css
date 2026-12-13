@@ -1,0 +1,4 @@
+.toggle { display: inline-flex; gap: 3px; padding: 3px; border-radius: 9px; background: #eef1f6; }
+.toggle button { min-width: 65px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 7px; background: transparent; color: #617086; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.toggle button:focus-visible { outline: 2px solid #3868e8; outline-offset: 2px; }
+.toggle button.active { background: #fff; color: #254db8; box-shadow: 0 1px 3px #1b2a441c; }
